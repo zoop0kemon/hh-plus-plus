@@ -266,9 +266,9 @@ class ImprovedWaifuModule extends CoreModule {
                         const offset = waifu_image.offset(), old_scale = scale
                         const point = {x: e.clientX-offset.left, y: e.clientY-offset.top}
                         if(e.originalEvent.deltaY < 0) {
-                            scale += 0.1;
+                            scale += 0.025;
                         } else {
-                            scale = Math.max(scale-0.05, 0.1);
+                            scale = Math.max(scale-0.025, 0.1);
                         }
                         // translation needs improvment
                         cord = {x: cord.x-(scale/old_scale-1)*(point.x-size.width*old_scale),
